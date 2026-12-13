@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-model-serving-platform) | [README](https://github.com/simoouahbiGHALINOA/eco-model-serving-platform#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-model-serving-platform/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Model Serving Platform** - Model Serving Platform is an ECO-SYS project concept for Compute and acceleration, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-model-serving-platform/](https://simoouahbighalinoa.github.io/eco-model-serving-platform/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
